@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black">
+    <main>
+        <nav class="flex justify-between m-5 ">
+            <h1 class="font-bold text-white mx-2 mt-2 text-2xl">Kanban Board</h1>
+            <button class="toggle-btn p-2 font-semibold rounded-2xl bg-white text-red-400 ml-1 mt-1">Add new Task</button>
+        </nav>
+        <div class="board  flex gap-10  h-[84vh]  mt-14 ml-14 mr-14">
+            <div id="t" class= "todo  text-white flex-1 border-2   rounded-3xl   shadow-2xl">
+                <div class="flex justify-between m-5">
+                    <h2 class="text-xl">To Do</h2>
+                    <h3 class="count text-xl
+                    ">0</h3>
+                </div>
+                
+            </div>
+            <div id="p" class="progress text-white flex-1  border-2 rounded-3xl border-white ">
+                <div class="flex justify-between m-5">
+                    <h2 class="text-xl">In Progress</h2>
+                    <h3 class="count text-xl
+                    ">0</h3>
+                </div>
+               
+            </div>
+            <div id="d" class="done text-white flex-1 border-2 rounded-3xl border-white ">
+                <div class="flex justify-between m-5">
+                    <h2 class="text-xl">Done</h2>
+                    <h3 class="count text-xl
+                    ">0</h3>
+                </div>
+                
+              
+                
+            </div>
+        </div>
+    </main>
+    <div class="addtask hidden ">
+        
+        <div class="taskbar flex justify-center items-center  h-screen w-screen absolute top-0 right-0 backdrop-blur-sm">
+        <div class=" center flex flex-col flex-wrap bg-gray-300 px-5 py-4 rounded-lg">
+            <input class="p-3 outline-none  mb-3 rounded-md" type="text" placeholder="Enter task">
+            <textarea class="p-3 outline-none rounded-md " name="" id="" placeholder="Enter the description..."></textarea>
+
+            <button class="task-btn bg-white  mt-5 w-fit p-2 rounded-md ml-16">Add task</button>
+            
+        </div>
+        
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
